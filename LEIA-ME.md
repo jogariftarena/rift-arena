@@ -8,4 +8,6 @@
 
 **Próximo passo:** depois da aprovação, trazer a versão final gerada no projeto de desenvolvimento.
 
-**Regra:** o desenvolvimento acontece em `2026-12 Rift Arena`. Nada entra aqui sem aprovação.
+**Regra:** o desenvolvimento acontece em `2026-12 Rift Arena`. Uma versão do jogo só entra aqui quando o responsável disser, de forma clara, que é para publicar no site. Versão pronta, teste aprovado ou elogio não contam como essa ordem.
+
+**Envio:** cada commit desta pasta vai sozinho para o GitHub (repositório privado `rift-arena`). Isso não publica o jogo em site nenhum: a publicação é um passo separado.
