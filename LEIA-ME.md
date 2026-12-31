@@ -4,10 +4,10 @@
 
 **Prazo:** sem prazo definido.
 
-**Situação:** vazio, aguardando a aprovação do jogo. Site de publicação a definir.
+**Situação:** versão 0.2.264 aprovada para publicação em 31/12/2026. Endereço: https://jogariftarena.vercel.app
 
-**Próximo passo:** depois da aprovação, trazer a versão final gerada no projeto de desenvolvimento.
+**Próximo passo:** a cada nova versão aprovada, trocar a pasta `site` pela versão final gerada no projeto de desenvolvimento.
 
 **Regra:** o desenvolvimento acontece em `2026-12 Rift Arena`. Uma versão do jogo só entra aqui quando o responsável disser, de forma clara, que é para publicar no site. Versão pronta, teste aprovado ou elogio não contam como essa ordem.
 
-**Envio:** cada commit desta pasta vai sozinho para o GitHub (repositório privado `rift-arena`). Isso não publica o jogo em site nenhum: a publicação é um passo separado.
+**Envio:** este repositório é público e está ligado à Vercel. **Todo commit enviado para a `main` atualiza o site sozinho.** Nada de senha, chave ou dado pessoal aqui.
