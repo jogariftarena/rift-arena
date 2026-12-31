@@ -4,7 +4,7 @@
 
 **Prazo:** sem prazo definido.
 
-**Situação:** versão 0.2.264 aprovada para publicação em 31/12/2026. Endereço: https://jogariftarena.vercel.app
+**Situação:** versão 0.2.267 aprovada para publicação em 31/12/2026. Endereço: https://jogariftarena.vercel.app
 
 **Próximo passo:** a cada nova versão aprovada, trocar a pasta `site` pela versão final gerada no projeto de desenvolvimento.
 
